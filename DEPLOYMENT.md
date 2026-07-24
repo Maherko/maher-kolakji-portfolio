@@ -14,11 +14,12 @@ npm run typecheck
 npm test
 npm run test:e2e
 npm run build
+npm run build:next
 ```
 
 ## Standard Next.js hosting
 
-Deploy the repository to a host supporting Next.js App Router. Use `npm run build` as the build command. This project configures `dist` as the Next.js build directory for Sites compatibility. No runtime secrets are required in the current configuration.
+For Sites, use `npm run build`; it creates a vinext/Cloudflare artifact under `dist` and copies the connected hosting metadata into it. For a standard Node.js Next host, use `npm run build:next`. No runtime secrets are required in the current configuration.
 
 ## Post-deployment
 

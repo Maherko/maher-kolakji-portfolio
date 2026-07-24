@@ -22,9 +22,12 @@ npm run typecheck
 npm test
 npm run test:e2e
 npm run build
+npm run build:next
 npm run start
 npm run analyze
 ```
+
+`build` creates the vinext/Cloudflare artifact used by Sites. `build:next` runs the canonical Next.js compiler as an additional compatibility gate.
 
 ## Configuration
 
