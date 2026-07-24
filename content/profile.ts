@@ -9,7 +9,7 @@ export const profile = {
   email: "maherkolakaji@gmail.com",
   github: "https://github.com/Maherko",
   linkedin: "https://www.linkedin.com/in/maherkolakaji",
-  siteUrl: "https://example.com",
+  siteUrl: "https://maher-kolakji-portfolio.maher-syrian21.chatgpt.site",
   availability: {
     en: "Open to frontend opportunities",
     ar: "متاح لفرص تطوير الواجهات الأمامية",

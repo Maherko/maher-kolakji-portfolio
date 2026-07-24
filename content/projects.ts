@@ -89,7 +89,7 @@ export const projects = [
     name: "SignalGuard",
     status: L("Portfolio project", "مشروع ملف أعمال"),
     repository: "",
-    demo: "",
+    demo: "https://maher-signalguard-demo.maher-syrian21.chatgpt.site",
     problem: L(
       "Fraud-monitoring analysts need to inspect high-volume event data without losing filter context or missing urgent alerts.",
       "يحتاج محللو مراقبة الاحتيال إلى فحص بيانات كثيفة من الأحداث من دون فقدان سياق التصفية أو تفويت التنبيهات العاجلة.",
