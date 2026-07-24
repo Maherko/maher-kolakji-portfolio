@@ -39,7 +39,7 @@
     "title": "About",
     "intro": "I approach frontend work as application engineering: defining ownership, failure behavior, and understandable interfaces before complexity leaks into every component.",
     "background": "Background",
-    "backgroundText": "My Informatics Engineering background in Artificial Intelligence shaped how I reason about data and systems. Experience with telecom fraud-monitoring interfaces gave me an interest in dense operational workflows, where clarity and predictable state matter.",
+    "backgroundText": "I studied Informatics Engineering with an Artificial Intelligence specialization at Arab International University from 2018 to 2025. I currently work remotely as a Product AI Engineer at Cellusys, building tools for telecom signaling analysis, anomaly visualization, fraud investigation, and system monitoring. Earlier frontend work at 3miles included Vue.js dashboards and React/Next.js website components.",
     "values": "Engineering values",
     "learning": "Learning approach",
     "learningText": "I learn by reducing a topic to observable behavior, building a small implementation, testing the boundary cases, and documenting the tradeoffs. The goal is transferable judgment, not collecting tools.",
@@ -50,7 +50,7 @@
     "intro": "I’m interested in frontend roles involving React, TypeScript, data-heavy interfaces, real-time behavior, offline workflows, accessibility, or Arabic RTL.",
     "fallback": "Direct contact details have not been configured yet.",
     "fallbackText": "Add an email address or professional profile in content/profile.ts to enable a real contact action. No message form is shown because there is no configured submission service.",
-    "email": "Send an email", "github": "GitHub profile", "linkedin": "LinkedIn profile"
+    "phone": "Call by phone", "email": "Send an email", "github": "GitHub profile", "linkedin": "LinkedIn profile"
   },
   "resume": {
     "title": "Resume", "summary": "Professional summary", "education": "Education", "experience": "Experience",

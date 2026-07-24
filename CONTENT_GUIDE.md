@@ -4,20 +4,17 @@ All fields below are intentionally editable without changing UI components.
 
 ## Must customize before public deployment
 
-In `content/profile.ts`:
+In `content/profile.ts` (now populated from Maher’s supplied CV; review whenever the CV changes):
 
-- `email`: add Maher’s real address, or leave empty.
-- `github`: add the full real profile URL, or leave empty.
-- `linkedin`: add the full real profile URL, or leave empty.
+- `phone`, `email`, `github`, and `linkedin`: verified from the supplied CV.
 - `siteUrl`: replace `https://example.com` with the production origin.
-- `resumePdf`: add a public path only after placing a real PDF in `public/resume/`.
+- `resumePdf`: points to the supplied CV at `public/resume/maher-kolakji-cv.pdf`.
 - Review both `summary.en` and `summary.ar`.
 
 In `content/education.ts`:
 
-- `institution`: add the real institution in both languages if it should be public.
-- `dates`: add only verified dates.
-- `experience`: currently empty. Add roles only from verified work history.
+- Education, dates, Cellusys, 3miles, Al Baraka Bank, and Syria International Islamic Bank entries are populated from the supplied CV.
+- Update role descriptions and dates only when verified against a newer CV.
 
 In `content/projects.ts`, verify against each real repository:
 

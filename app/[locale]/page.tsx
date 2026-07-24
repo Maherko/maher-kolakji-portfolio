@@ -90,7 +90,7 @@ export default async function Home({ params }: { params: Promise<{ locale: Local
       <section className="mx-auto max-w-7xl px-5 py-24 lg:px-8">
         <Reveal><SectionHeading title={t("home.principles")} description={t("home.principlesIntro")} /></Reveal>
         <div className="mt-12 grid gap-px overflow-hidden rounded-3xl border border-line bg-line md:grid-cols-2">
-          {principles[locale].map(([title, copy], index) => <div key={title} className="bg-paper p-7 sm:p-9"><span className="font-mono text-xs text-accent">0{index + 1}</span><h3 className="mt-4 text-xl font-bold">{title}</h3><p className="mt-3 leading-7 text-ink/65">{copy}</p></div>)}
+          {(principles[locale] ?? principles.en).map(([title, copy], index) => <div key={title} className="bg-paper p-7 sm:p-9"><span className="font-mono text-xs text-accent">0{index + 1}</span><h3 className="mt-4 text-xl font-bold">{title}</h3><p className="mt-3 leading-7 text-ink/65">{copy}</p></div>)}
         </div>
       </section>
 

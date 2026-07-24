@@ -7,6 +7,7 @@ export const profileSchema = z.object({
   name: z.string().min(1),
   title: localizedSchema,
   location: localizedSchema,
+  phone: z.string(),
   email: z.union([z.literal(""), z.email()]),
   github: optionalUrl,
   linkedin: optionalUrl,

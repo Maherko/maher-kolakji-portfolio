@@ -6,7 +6,7 @@ export const validatedProfile = profileSchema.parse(profile);
 export const validatedProjects = projects.map((project) => projectSchema.parse(project));
 
 export function localize(value: Localized, locale: Locale) {
-  return value[locale];
+  return value[locale] ?? value.en;
 }
 
 export function configuredLinks(

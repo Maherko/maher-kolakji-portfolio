@@ -59,7 +59,7 @@ Set `email`, `github`, and/or `linkedin` in `content/profile.ts`. The contact pa
 
 ## Resume PDF
 
-Place a real PDF in `public/resume/` and set `resumePdf` to `/resume/filename.pdf`. The download button remains absent until configured. The HTML resume always supports browser printing.
+The supplied CV is stored at `public/resume/maher-kolakji-cv.pdf`, and `resumePdf` points to it. Replace that file and update the path if the filename changes. The HTML resume also supports browser printing.
 
 ## Localization
 

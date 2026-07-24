@@ -24,12 +24,15 @@ test("filters projects and preserves filter in URL", async ({ page }) => {
   await expect(page.getByRole("status")).toContainText(/project/);
 });
 
-test("unconfigured external links and PDF are hidden", async ({ page }) => {
+test("unconfigured project links are hidden and the real CV is available", async ({ page }) => {
   await page.goto("/en/projects/teamflow");
   await expect(page.getByRole("link", { name: /live demo/i })).toHaveCount(0);
   await expect(page.getByRole("link", { name: /repository/i })).toHaveCount(0);
   await page.goto("/en/resume");
-  await expect(page.getByRole("link", { name: /download pdf/i })).toHaveCount(0);
+  await expect(page.getByRole("link", { name: /download pdf/i })).toHaveAttribute(
+    "href",
+    "/resume/maher-kolakji-cv.pdf",
+  );
 });
 
 test("resume exposes a real print action", async ({ page }) => {
