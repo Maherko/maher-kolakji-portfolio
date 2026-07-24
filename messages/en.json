@@ -1,0 +1,63 @@
+{
+  "nav": { "home": "Home", "projects": "Projects", "about": "About", "resume": "Resume", "contact": "Contact", "menu": "Open navigation" },
+  "actions": { "viewProjects": "View projects", "viewCaseStudy": "Read case study", "contact": "Contact me", "print": "Print resume", "download": "Download PDF", "clear": "Clear filters", "back": "Back to projects", "skip": "Skip to content" },
+  "home": {
+    "eyebrow": "Frontend systems for real conditions",
+    "hero": "I build reliable React applications for large datasets, real-time updates, unstable networks, and bilingual interfaces.",
+    "intro": "I care about the states between a polished mockup and dependable software: loading, failure, recovery, synchronization, focus, and direction.",
+    "highlights": "Technical highlights",
+    "featured": "Selected engineering case studies",
+    "featuredIntro": "Three focused projects exploring state, data, connectivity, and accessible interface design.",
+    "principles": "How I think about frontend engineering",
+    "principlesIntro": "A few constraints I treat as part of the product—not cleanup work.",
+    "cta": "Building a demanding React interface?",
+    "ctaText": "I’m open to frontend opportunities where thoughtful architecture and dependable user experience matter."
+  },
+  "projects": {
+    "title": "Projects",
+    "intro": "Technical case studies shaped around difficult frontend conditions, not decorative feature lists.",
+    "search": "Search projects",
+    "searchPlaceholder": "Search by problem or technology…",
+    "technology": "Technology",
+    "focus": "Technical focus",
+    "results": "{count, plural, =0 {No projects} one {# project} other {# projects}}",
+    "noResults": "No project matches those filters. Clear a filter to see the full set.",
+    "interfacePreview": "Interface preview",
+    "status": "Status",
+    "problem": "Problem",
+    "technicalFocus": "Technical focus"
+  },
+  "case": {
+    "overview": "Overview", "target": "Target user", "objectives": "Technical objectives", "features": "Implemented scope",
+    "architecture": "Architecture", "diagram": "Architecture diagram", "ownership": "State ownership",
+    "concern": "Concern", "owner": "Owner", "challenge": "Important engineering challenge",
+    "states": "Loading and failure states", "state": "State", "handling": "Handling",
+    "accessibility": "Accessibility", "performance": "Performance", "testing": "Meaningful tests",
+    "lessons": "Lessons learned", "links": "Project links", "repo": "View repository", "demo": "Open live demo"
+  },
+  "about": {
+    "title": "About",
+    "intro": "I approach frontend work as application engineering: defining ownership, failure behavior, and understandable interfaces before complexity leaks into every component.",
+    "background": "Background",
+    "backgroundText": "My Informatics Engineering background in Artificial Intelligence shaped how I reason about data and systems. Experience with telecom fraud-monitoring interfaces gave me an interest in dense operational workflows, where clarity and predictable state matter.",
+    "values": "Engineering values",
+    "learning": "Learning approach",
+    "learningText": "I learn by reducing a topic to observable behavior, building a small implementation, testing the boundary cases, and documenting the tradeoffs. The goal is transferable judgment, not collecting tools.",
+    "skills": "Practical skills"
+  },
+  "contact": {
+    "title": "Let’s talk",
+    "intro": "I’m interested in frontend roles involving React, TypeScript, data-heavy interfaces, real-time behavior, offline workflows, accessibility, or Arabic RTL.",
+    "fallback": "Direct contact details have not been configured yet.",
+    "fallbackText": "Add an email address or professional profile in content/profile.ts to enable a real contact action. No message form is shown because there is no configured submission service.",
+    "email": "Send an email", "github": "GitHub profile", "linkedin": "LinkedIn profile"
+  },
+  "resume": {
+    "title": "Resume", "summary": "Professional summary", "education": "Education", "experience": "Experience",
+    "projects": "Selected projects", "skills": "Skills", "contact": "Contact"
+  },
+  "theme": { "toggle": "Toggle color theme", "light": "Light", "dark": "Dark", "system": "System" },
+  "language": { "switch": "العربية", "label": "Switch language to Arabic" },
+  "footer": { "note": "Designed for clarity, resilience, and both reading directions.", "top": "Back to top" },
+  "notFound": { "title": "Page not found", "text": "The page may have moved or the address may be incorrect.", "home": "Return home" }
+}
