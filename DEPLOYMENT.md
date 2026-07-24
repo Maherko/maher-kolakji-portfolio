@@ -18,7 +18,7 @@ npm run build
 
 ## Standard Next.js hosting
 
-Deploy the repository to a host supporting Next.js App Router. Use `npm run build` as the build command and `.next` as the framework output. No runtime secrets are required in the current configuration.
+Deploy the repository to a host supporting Next.js App Router. Use `npm run build` as the build command. This project configures `dist` as the Next.js build directory for Sites compatibility. No runtime secrets are required in the current configuration.
 
 ## Post-deployment
 
