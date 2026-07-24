@@ -9,7 +9,7 @@ export const projects = [
     name: "TeamFlow",
     status: L("Portfolio project", "مشروع ملف أعمال"),
     repository: "",
-    demo: "",
+    demo: "https://maher-teamflow-demo.maher-syrian21.chatgpt.site",
     problem: L(
       "Collaborative task boards become unreliable when several people edit the same work or lose connectivity.",
       "تفقد لوحات المهام التعاونية موثوقيتها عندما يعدّل عدة أشخاص العمل نفسه أو ينقطع اتصالهم.",
@@ -164,7 +164,7 @@ export const projects = [
     name: "SouqSync",
     status: L("Portfolio project", "مشروع ملف أعمال"),
     repository: "",
-    demo: "",
+    demo: "https://maher-souqsync-demo.maher-syrian21.chatgpt.site",
     problem: L(
       "A point-of-sale workflow must continue during unreliable connectivity without creating duplicate sales during recovery.",
       "يجب أن يستمر نظام نقطة البيع أثناء ضعف الاتصال من دون إنشاء مبيعات مكررة عند عودة الشبكة.",
